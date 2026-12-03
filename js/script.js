@@ -10,7 +10,9 @@ for (let i = 0; i < images.length; i++) {
     images[i].style.transform = "rotate(0deg) scale(1)";
   });
 }
-const boutons = document.querySelectorAll(".btn, .rotation-btn");
+const boutons = document.querySelectorAll(
+  ".btn, .rotation-btn, .lien-navigation",
+);
 
 for (let i = 0; i < boutons.length; i++) {
   boutons[i].addEventListener("mouseenter", function () {
