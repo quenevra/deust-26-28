@@ -11,47 +11,39 @@
     />
 
     <title>CV | Portfolio 2026</title>
+
     <link rel="stylesheet" href="css/variables.css" />
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/cv.css" />
+
     <script src="js/script.js" defer></script>
   </head>
 
   <body class="page-cv">
     <header>
-      <div class="conteneur">
-        <h1 class="logo">PORTFOLIO <span>· 2026</span></h1>
-        <nav aria-label="Navigation principale">
-          <ul>
-            <li>
-              <a href="index.html" class="btn"> Accueil </a>
-            </li>
+      <h1 class="logo">PORTFOLIO <small>· 2026</small></h1>
 
-            <li>
-              <a href="indextailwind.html" class="btn" aria-current="page">
-                Accueil tailwind
-              </a>
-            </li>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html" class="btn">Accueil</a></li>
 
-            <li>
-              <a href="Projets.html" class="btn"> Projets </a>
-            </li>
+          <li>
+            <a href="indextailwind.html" class="btn">Accueil tailwind</a>
+          </li>
 
-            <li>
-              <a href="cv.html" class="btn" aria-current="page"> CV </a>
-            </li>
+          <li><a href="Projets.html" class="btn">Projets</a></li>
 
-            <li>
-              <a href="contact.html" class="btn"> Contact </a>
-            </li>
+          <li>
+            <a href="cv.html" class="btn" aria-current="page">CV</a>
+          </li>
 
-            <li>
-              <a href="apropos.html" class="btn"> À propos </a>
-            </li>
-          </ul>
-        </nav>
-      </div>
+          <li><a href="contact.html" class="btn">Contact</a></li>
+
+          <li><a href="apropos.html" class="btn">À propos</a></li>
+        </ul>
+      </nav>
     </header>
+
     <main>
       <section class="banniere-cv">
         <h2>Mon parcours professionnel</h2>
@@ -62,8 +54,9 @@
           l’Internet.
         </p>
       </section>
+
       <section class="recherche-stage">
-        <h3>Ma recherche de stage</h3>
+        <h2>Ma recherche de stage</h2>
 
         <p>
           Je suis à la recherche d'un stage de 300 heures non gratifié, selon le
@@ -71,13 +64,14 @@
           semaine en formation.
         </p>
       </section>
-      <section class="telechargement-cv" id="telecharger-cv">
-        <div class="contenu-telechargement">
-          <div class="icone-pdf">
-            <span>PDF</span>
-          </div>
 
-          <div class="texte-telechargement">
+      <section class="telechargement-cv" id="telecharger-cv">
+        <article class="contenu-telechargement">
+          <figure class="icone-pdf">
+            <figcaption>PDF</figcaption>
+          </figure>
+
+          <section class="texte-telechargement">
             <h2>Mon CV en version PDF</h2>
 
             <p>Ici se trouve mon CV au format PDF.</p>
@@ -89,118 +83,110 @@
             >
               Télécharger mon CV
             </a>
-          </div>
-        </div>
+          </section>
+        </article>
       </section>
+
       <section class="section-cv" id="experiences">
         <h2>Expériences professionnelles</h2>
 
-        <div class="liste-experiences">
-          <article class="experience">
+        <ol class="liste-experiences">
+          <li class="experience">
             <h3>Cuisinier</h3>
 
             <p>Les Grandes Tables du Channel – Calais</p>
+            <time class="date-experience">Août 2022 – Juin 2026</time>
+          </li>
 
-            <span class="date-experience"> Août 2022 – Juin 2026 </span>
-          </article>
-
-          <article class="experience">
+          <li class="experience">
             <h3>Musicien de session</h3>
 
             <p>Beaubec-la-Rosière</p>
+            <time class="date-experience">Mars – Avril 2021, puis décembre 2021</time>
+          </li>
 
-            <span class="date-experience">
-              Mars – Avril 2021, puis décembre 2021
-            </span>
-          </article>
-
-          <article class="experience">
+          <li class="experience">
             <h3>Production Manager</h3>
 
             <p>Velicious Burger – Lille</p>
+            <time class="date-experience">Décembre 2021 – Mars 2022</time>
+          </li>
 
-            <span class="date-experience"> Décembre 2021 – Mars 2022 </span>
-          </article>
-
-          <article class="experience">
+          <li class="experience">
             <h3>Chef de cuisine (remplacement)</h3>
 
             <p>Le Glaz – Lille</p>
+            <time class="date-experience">Juin – Septembre 2021</time>
+          </li>
 
-            <span class="date-experience"> Juin – Septembre 2021 </span>
-          </article>
-
-          <article class="experience">
+          <li class="experience">
             <h3>Cuisinier (remplacement)</h3>
 
             <p>Las Tapas – Lille</p>
+            <time class="date-experience">Juin 2021</time>
+          </li>
 
-            <span class="date-experience"> Juin 2021 </span>
-          </article>
-
-          <article class="experience">
+          <li class="experience">
             <h3>Cuisinier</h3>
 
             <p>La Crêperie des Beaux-Arts – Lille</p>
-
-            <span class="date-experience"> Octobre 2019 – Décembre 2021 </span>
-          </article>
-        </div>
+            <time class="date-experience">Octobre 2019 – Décembre 2021</time>
+          </li>
+        </ol>
       </section>
+
       <section class="section-cv" id="formations">
         <h2>Formations</h2>
 
-        <div class="liste-formations">
-          <article class="formation">
+        <ol class="liste-formations">
+          <li class="formation">
             <h3>DEUST Webmaster et Métiers de l’Internet</h3>
 
             <p>Université du Littoral Côte d'Opale – Calais</p>
+            <time class="date-formation">2026 – 2028</time>
+          </li>
 
-            <span class="date-formation"> 2026 – 2028 </span>
-          </article>
-
-          <article class="formation">
+          <li class="formation">
             <h3>CAP Cuisine</h3>
 
             <p>Campus Pro – Hellemmes</p>
+            <time class="date-formation">2018</time>
+          </li>
 
-            <span class="date-formation"> 2018 </span>
-          </article>
-
-          <article class="formation">
+          <li class="formation">
             <h3>Licence de Musique et de Musicologie</h3>
 
             <p>Université Lille 3 Charles-de-Gaulle – Lille</p>
+            <time class="date-formation">2013 – 2016</time>
+          </li>
 
-            <span class="date-formation"> 2013 – 2016 </span>
-          </article>
-
-          <article class="formation">
+          <li class="formation">
             <h3>Baccalauréat série L – Mention Bien</h3>
 
             <p>Spécialité Musique – Lycée Sophie Berthelot, Calais</p>
-
-            <span class="date-formation"> 2011 – 2013 </span>
-          </article>
-        </div>
+            <time class="date-formation">2011 – 2013</time>
+          </li>
+        </ol>
       </section>
+
       <section class="section-cv" id="langues">
         <h2>Langues</h2>
 
-        <div class="liste-langues">
-          <article class="langue">
+        <ul class="liste-langues">
+          <li class="langue">
             <h3>Anglais</h3>
 
             <p>Intermédiaire</p>
-          </article>
+          </li>
 
-          <article class="langue">
+          <li class="langue">
             <h3>Espagnol</h3>
 
             <p>Débutant</p>
-          </article>
-        </div>
+          </li>
+        </ul>
       </section>
+
       <section class="section-cv" id="competences">
         <h2>Compétences personnelles</h2>
 
@@ -214,12 +200,13 @@
           <li>Organisation</li>
 
           <li>Travail en équipe</li>
-
+          
           <li>Adaptabilité</li>
 
           <li>Réactivité</li>
         </ul>
       </section>
+
       <section class="section-cv" id="centres-interet">
         <h2>Centres d'intérêt</h2>
 
@@ -240,6 +227,7 @@
           </li>
         </ul>
       </section>
+
       <section class="section-cv">
         <h2>Me contacter</h2>
 
@@ -255,10 +243,9 @@
         </p>
       </section>
     </main>
+
     <footer>
-      <div class="conteneur">
-        <p>&copy; 2026 - Portfolio personnel</p>
-      </div>
+      <p>&copy; 2026 - Portfolio personnel</p>
     </footer>
   </body>
 </html>

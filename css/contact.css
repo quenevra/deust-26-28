@@ -6,6 +6,7 @@
     width: min(100% - 2rem, 1100px);
     margin-inline: auto;
 }
+
 .banniere-contact {
     margin-top: 2rem;
     padding: clamp(2rem, 5vw, 4rem) 1.5rem;
@@ -33,6 +34,7 @@
     margin-inline: auto;
     line-height: 1.7;
 }
+
 .grille-contact {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -90,6 +92,7 @@
     overflow-wrap: anywhere;
     line-height: 1.6;
 }
+
 .contact-link {
     display: inline-block;
 
@@ -110,6 +113,7 @@
     outline: 3px solid crimson;
     outline-offset: 4px;
 }
+
 .bouton-contact {
     display: inline-block;
 
@@ -137,6 +141,7 @@
     outline: 3px solid crimson;
     outline-offset: 4px;
 }
+
 .section-formulaire {
     margin-block: 4rem;
 }
@@ -161,7 +166,10 @@
 }
 
 .champ-formulaire {
-    margin-bottom: 1.5rem;
+    margin: 0 0 1.5rem;
+    padding: 0;
+    border: none;
+    min-width: 0;
 }
 
 .champ-formulaire label {
@@ -188,6 +196,7 @@
 
     color: #222;
     font: inherit;
+    box-sizing: border-box;
 }
 
 .champ-formulaire textarea {
@@ -265,6 +274,7 @@
     .bouton-envoi {
         width: 100%;
         text-align: center;
+        box-sizing: border-box;
     }
 
 }
@@ -276,4 +286,5 @@
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
     }
+
 }
